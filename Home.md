@@ -7,7 +7,7 @@ Acknowledgments: Thanks to the Houck Group at Princeton University for their dir
 
 
 ## Table of Contents: 
-[Parts List](https://github.com/Nikhil-a29/ArduinoDAC/blob/master/README.md#parts-list)
+[Parts List](https://github.com/Nikhil-a29/ArduinoDAC/blob/master/Wiki.md#parts-list)
 
 [Build Instructions with Pictures](https://github.com/Nikhil-a29/ArduinoDAC/blob/master/README.md#build)
 
